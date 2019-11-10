@@ -2,3 +2,10 @@
 1. http://laptrinhwebtucobandennangcaoonline.edumall.vn/?utm_campaign=Combo_vietnd.03_vietnd.09_hiennl.06&utm_medium=FA_Combo_HuyTQ7_vietnn4_contentmoi_anhcu_1_1&utm_source=FA&fbclid=IwAR3r93LFLZBoRJQUaqY1KTjPi0DAGU5lxGFHQEWkHEOxKmDl_U-nn2uqqlU
 # Nguồn tự học web front-end và web configuration ngon bổ rẻ
 * CSS Diner: Luyện tập CSS selector cũng giống như chọn lựa trái cây và rau củ vậy! CSS selector rất quan trọng để xây dựng nên một nền tảng CSS sạch và bền vững. [https://flukeout.github.io/](css dinner)
+* CSS Grid : gridbyexample.com
+# Templating engines : 
+* Mặc dù không hoạt động như các framework Angular hay React, các engines này giúp chúng ta tránh khỏi những khó khăn khi viết một HTML đơn thuần, chẳng hạn như tổng hợp danh sách. Bạn có thể vừa học vừa ứng dụng các object nhỏ này.
+* Ý tưởng đằng sau những loại công cụ này đang trợ giúp các block của HTML bằng việc tạo ra các template từ các nhóm logic (giống như thẻ của dữ liệu) và cho phép các dữ liệu được chèn vào một vùng cụ thể của template ngay tại thời điểm hoạt động. Bằng cách này, một nhóm đơn lẻ của HTML có thể được tái sử dụng trong khi những thứ nổi bật thực tế chỉ cần tồn tại đúng 1 lần duy nhất (chúng ta cũng có thể sử dụng cách này để tránh các framework vượt mức).
+*  Ngoài ra Express cũng đã hỗ trợ một số template engine (không liệt kê trong bài này).
+* https://pugjs.org/api/getting-started.html
+*  https://topdev.vn/blog/hoc-front-end/?fbclid=IwAR1vkkLm12EZZDUO75iHLvQivjZLyR9Tl41xQ6NJDgPkaNDiDH1m4hgPwkk

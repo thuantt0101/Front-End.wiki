@@ -9,3 +9,5 @@
 *  Ngoài ra Express cũng đã hỗ trợ một số template engine (không liệt kê trong bài này).
 * https://pugjs.org/api/getting-started.html
 *  https://topdev.vn/blog/hoc-front-end/?fbclid=IwAR1vkkLm12EZZDUO75iHLvQivjZLyR9Tl41xQ6NJDgPkaNDiDH1m4hgPwkk
+# Sublime text 3 config
+* https://medium.com/on-web-development/setting-up-sublime-text-3-614d88e04ee

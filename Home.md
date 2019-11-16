@@ -13,3 +13,5 @@
 * https://medium.com/on-web-development/setting-up-sublime-text-3-614d88e04ee
 # Một số mẫu menu đẹp
 *  https://vinhweb.com/tong-hop-mot-so-mau-menu-css-cuc-on-tu-codepen/
+# css flex cho người mới tìm hiểu
+* https://topdev.vn/blog/huong-dan-su-dung-css-flexbox-cho-nguoi-moi-tim-hieu/?fbclid=IwAR0y0i-JS_zLQLHcnHcgGiBM57E1mmGa_fBuoIQUJDzKavAPCR3tJAmQxS8

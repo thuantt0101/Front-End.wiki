@@ -15,3 +15,5 @@
 *  https://vinhweb.com/tong-hop-mot-so-mau-menu-css-cuc-on-tu-codepen/
 # css flex cho người mới tìm hiểu
 * https://topdev.vn/blog/huong-dan-su-dung-css-flexbox-cho-nguoi-moi-tim-hieu/?fbclid=IwAR0y0i-JS_zLQLHcnHcgGiBM57E1mmGa_fBuoIQUJDzKavAPCR3tJAmQxS8
+# mau trang web dep
+* https://www.ifisolution.com/?fbclid=IwAR2ngL6eYuIBfDgfY9aIWy6wpy20zF2er0_pwMmhg7byGPfglRqpr62lhTU

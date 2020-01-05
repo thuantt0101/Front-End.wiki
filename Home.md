@@ -20,3 +20,5 @@
 * https://topdev.vn/blog/huong-dan-su-dung-css-flexbox-cho-nguoi-moi-tim-hieu/?fbclid=IwAR0y0i-JS_zLQLHcnHcgGiBM57E1mmGa_fBuoIQUJDzKavAPCR3tJAmQxS8
 # mau trang web dep
 * https://www.ifisolution.com/?fbclid=IwAR2ngL6eYuIBfDgfY9aIWy6wpy20zF2er0_pwMmhg7byGPfglRqpr62lhTU
+* Child rows (show extra / detailed informati
+[https://datatables.net/examples/api/row_details.html](https://datatables.net/examples/api/row_details.html)
